@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Orbitron', sans-serif;
+    background: #000;
+    color: white;
+}
+
+/* BIENVENIDA */
+#bienvenida {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    animation: fadeOut 3s forwards;
+}
+
+/* HEADER FIXED BIEN HECHO */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.9);
+    backdrop-filter: blur(10px);
+    text-align: center;
+    padding: 10px;
+    z-index: 1000;
+}
+
+/* ESPACIO PARA QUE NO SE ENCIME */
+body {
+    padding-top: 100px;
+}
+
+/* TITULO */
+.titulo {
+    font-size: 35px;
+    background: url('calacas.jpg') center/cover;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+/* NAV */
+nav a {
+    color: red;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* SECCIONES */
+section {
+    padding: 60px 10%;
+}
+
+.oscuro {
+    background: #0a0a0a;
+}
+
+/* VIDEO NEON */
+.video-neon {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.video-neon video {
+    width: 100%;
+    max-width: 650px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px red, 0 0 40px red;
+}
+
+/* BOTÓN AUDIO */
+#activarAudio {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: red;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* PRODUCTOS */
+.contenedor-productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    background: #111;
+    padding: 20px;
+    width: 280px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px red;
+}
+
+.card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+/* ANIMACIÓN */
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: 1s;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+/* ANIMACIÓN BIENVENIDA */
+@keyframes fadeOut {
+    0% {opacity: 1;}
+    100% {opacity: 0; visibility: hidden;}
+}
